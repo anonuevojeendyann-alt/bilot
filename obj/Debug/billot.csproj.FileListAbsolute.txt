@@ -1,0 +1,13 @@
+C:\JEENDYYYYY\billot\bin\Debug\billot.exe.config
+C:\JEENDYYYYY\billot\bin\Debug\billot.exe
+C:\JEENDYYYYY\billot\bin\Debug\billot.pdb
+C:\JEENDYYYYY\billot\obj\Debug\billot.csproj.AssemblyReference.cache
+C:\JEENDYYYYY\billot\obj\Debug\billot.Form1.resources
+C:\JEENDYYYYY\billot\obj\Debug\billot.Properties.Resources.resources
+C:\JEENDYYYYY\billot\obj\Debug\billot.csproj.GenerateResource.cache
+C:\JEENDYYYYY\billot\obj\Debug\billot.csproj.CoreCompileInputs.cache
+C:\JEENDYYYYY\billot\obj\Debug\billot.exe
+C:\JEENDYYYYY\billot\obj\Debug\billot.pdb
+C:\JEENDYYYYY\billot\obj\Debug\billot.exe.config
+C:\JEENDYYYYY\billot\obj\Debug\billot.Form2.resources
+C:\JEENDYYYYY\billot\obj\Debug\billot.Tenant.resources
